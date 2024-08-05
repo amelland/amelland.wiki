@@ -1,0 +1,1 @@
+Selalu mencari solusi terbaik,dan menciptakan yang terbaik
